@@ -1,0 +1,256 @@
+{
+  "lessons": [
+    {
+      "id": "mod_01",
+      "title": "Module 1: Budgeting Mastery",
+      "content": "Master the art of the 50/30/20 rule, tracking expenses, and differentiating needs from wants.",
+      "quizzes": [
+        {
+          "q_id": 1,
+          "question": "1. In the 50/30/20 rule, what does the '50' represent?",
+          "options": ["Savings", "Wants", "Needs", "Debt Repayment"],
+          "correct_option": "Needs",
+          "misconception_map": {
+            "Savings": {"cat": "Rule Confusion", "text": "Savings is the 20% category."},
+            "Wants": {"cat": "Rule Confusion", "text": "Wants are limited to 30%."},
+            "Debt Repayment": {"cat": "Category Error", "text": "Debt usually falls under Savings/Financial Goals (20%)."}
+          }
+        },
+        {
+          "q_id": 2,
+          "question": "2. Which of the following is considered a 'Fixed Need'?",
+          "options": ["Netflix Subscription", "Rent Payment", "Dining Out", "New Clothes"],
+          "correct_option": "Rent Payment",
+          "misconception_map": {
+            "Netflix Subscription": {"cat": "Wants vs Needs", "text": "Entertainment is a Want, not a Need."},
+            "Dining Out": {"cat": "Wants vs Needs", "text": "Food is a need, but restaurants are a Want."},
+            "New Clothes": {"cat": "Wants vs Needs", "text": "Unless essential for work/warmth, fashion is a Want."}
+          }
+        },
+        {
+          "q_id": 3,
+          "question": "3. When should you adjust your budget?",
+          "options": ["Only once a year", "Never, stick to the plan", "When income or goals change", "When you want to buy a luxury item"],
+          "correct_option": "When income or goals change",
+          "misconception_map": {
+            "Only once a year": {"cat": "Rigidity Bias", "text": "Budgets should be dynamic and reviewed monthly."},
+            "Never, stick to the plan": {"cat": "Rigidity Bias", "text": "Life changes; a rigid budget will fail."},
+            "When you want to buy a luxury item": {"cat": "Impulse Control", "text": "Budgets shouldn't change just to justify impulse buys."}
+          }
+        },
+        {
+          "q_id": 4,
+          "question": "4. What is 'Zero-Based Budgeting'?",
+          "options": ["Spending zero dollars", "Income minus Expenses equals Zero", "Having zero debt", "Saving nothing"],
+          "correct_option": "Income minus Expenses equals Zero",
+          "misconception_map": {
+            "Spending zero dollars": {"cat": "Term Misinterpretation", "text": "It means assigning every dollar a job, not spending nothing."},
+            "Having zero debt": {"cat": "Term Misinterpretation", "text": "This is debt freedom, not zero-based budgeting."},
+            "Saving nothing": {"cat": "Savings Neglect", "text": "You still save; you just assign money to the savings bucket."}
+          }
+        },
+        {
+          "q_id": 5,
+          "question": "5. Which app feature helps most with budgeting?",
+          "options": ["Stock tickers", "Expense Categorization", "Crypto news", "Social sharing"],
+          "correct_option": "Expense Categorization",
+          "misconception_map": {
+            "Stock tickers": {"cat": "Tool Misalignment", "text": "That is for investing, not budgeting."},
+            "Crypto news": {"cat": "Tool Misalignment", "text": "Speculation is not budgeting."},
+            "Social sharing": {"cat": "Privacy Error", "text": "Budgeting is personal; sharing isn't a core feature."}
+          }
+        },
+        {
+          "q_id": 6,
+          "question": "6. If you overspend in one category, what should you do?",
+          "options": ["Ignore it", "Take from another category", "Use a credit card", "Give up on the budget"],
+          "correct_option": "Take from another category",
+          "misconception_map": {
+            "Ignore it": {"cat": "Ostrich Effect", "text": "Ignoring it leads to debt."},
+            "Use a credit card": {"cat": "Debt Trap", "text": "Using credit to cover budget holes creates a debt cycle."},
+            "Give up on the budget": {"cat": "Perfectionism Fallacy", "text": "One mistake shouldn't stop your progress."}
+          }
+        },
+        {
+          "q_id": 7,
+          "question": "7. Gross Income vs. Net Income: Which do you budget with?",
+          "options": ["Gross Income", "Net Income", "Projected Income", "Pre-tax Income"],
+          "correct_option": "Net Income",
+          "misconception_map": {
+            "Gross Income": {"cat": "Income Estimation Error", "text": "You can't spend taxes. Budget with what hits your bank."},
+            "Projected Income": {"cat": "Optimism Bias", "text": "Don't budget money you don't have yet."},
+            "Pre-tax Income": {"cat": "Income Estimation Error", "text": "Same as Gross. Taxes must be paid first."}
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod_02",
+      "title": "Module 2: Investing & Growth",
+      "content": "Understand compound interest, risk tolerance, and asset classes.",
+      "quizzes": [
+        {
+          "q_id": 1,
+          "question": "1. What is Compound Interest?",
+          "options": ["Interest on principal only", "Interest on interest", "A bank fee", "A stock dividend"],
+          "correct_option": "Interest on interest",
+          "misconception_map": {
+             "Interest on principal only": {"cat": "Simple Interest Confusion", "text": "That is Simple Interest. Compound is exponential."},
+             "A bank fee": {"cat": "Definition Error", "text": "It is a gain, not a fee."},
+             "A stock dividend": {"cat": "Definition Error", "text": "Dividends are payouts; compounding is growth mechanics."}
+          }
+        },
+        {
+          "q_id": 2,
+          "question": "2. Which asset class generally has the highest risk/reward?",
+          "options": ["Government Bonds", "Savings Accounts", "Individual Stocks", "Certificates of Deposit"],
+          "correct_option": "Individual Stocks",
+          "misconception_map": {
+             "Government Bonds": {"cat": "Risk Assessment Error", "text": "Bonds are generally low risk/low reward."},
+             "Savings Accounts": {"cat": "Risk Assessment Error", "text": "These are the safest but lowest reward."},
+             "Certificates of Deposit": {"cat": "Risk Assessment Error", "text": "CDs are very safe fixed-income assets."}
+          }
+        },
+        {
+          "q_id": 3,
+          "question": "3. What does 'Diversification' mean?",
+          "options": ["Buying only tech stocks", "Spreading investments across assets", "Putting all money in one bank", "Day trading"],
+          "correct_option": "Spreading investments across assets",
+          "misconception_map": {
+             "Buying only tech stocks": {"cat": "Concentration Risk", "text": "That is sector concentration, not diversification."},
+             "Putting all money in one bank": {"cat": "Concentration Risk", "text": "Putting all eggs in one basket is risky."},
+             "Day trading": {"cat": "Strategy Confusion", "text": "Day trading is a high-risk activity, not a safety strategy."}
+          }
+        },
+        {
+          "q_id": 4,
+          "question": "4. What is a 'Bear Market'?",
+          "options": ["Market is going up", "Market is going down", "Market is flat", "Market is closed"],
+          "correct_option": "Market is going down",
+          "misconception_map": {
+             "Market is going up": {"cat": "Terminology Swap", "text": "That is a Bull Market."},
+             "Market is flat": {"cat": "Terminology Error", "text": "That is a Stagnant Market."},
+             "Market is closed": {"cat": "Terminology Error", "text": "Market hours are unrelated to animal terms."}
+          }
+        },
+        {
+          "q_id": 5,
+          "question": "5. Why is inflation bad for savings accounts?",
+          "options": ["It increases fees", "It lowers purchasing power", "It freezes accounts", "It increases taxes"],
+          "correct_option": "It lowers purchasing power",
+          "misconception_map": {
+             "It increases fees": {"cat": "Causation Error", "text": "Inflation doesn't directly set bank fees."},
+             "It freezes accounts": {"cat": "Myth", "text": "Inflation does not lock your money."},
+             "It increases taxes": {"cat": "Tax Confusion", "text": "Inflation is an economic force, not a tax code."}
+          }
+        },
+        {
+          "q_id": 6,
+          "question": "6. What is an ETF?",
+          "options": ["Electronic Transfer Fund", "Exchange Traded Fund", "Emergency Tax Fund", "Equity Total Fee"],
+          "correct_option": "Exchange Traded Fund",
+          "misconception_map": {
+             "Electronic Transfer Fund": {"cat": "Acronym Guessing", "text": "Incorrect acronym."},
+             "Emergency Tax Fund": {"cat": "Acronym Guessing", "text": "Incorrect acronym."},
+             "Equity Total Fee": {"cat": "Acronym Guessing", "text": "Incorrect acronym."}
+          }
+        },
+        {
+          "q_id": 7,
+          "question": "7. Which comes first in financial planning?",
+          "options": ["Buying Crypto", "Emergency Fund", "Buying a House", "Angel Investing"],
+          "correct_option": "Emergency Fund",
+          "misconception_map": {
+             "Buying Crypto": {"cat": "Priority Error", "text": "High risk assets come last."},
+             "Buying a House": {"cat": "Priority Error", "text": "You need a safety net before a mortgage."},
+             "Angel Investing": {"cat": "Priority Error", "text": "This requires disposable wealth."}
+          }
+        }
+      ]
+    },
+    {
+      "id": "mod_03",
+      "title": "Module 3: Debt & Credit",
+      "content": "Learn how to manage debt, understand credit scores, and avoid predatory lending.",
+      "quizzes": [
+        {
+          "q_id": 1,
+          "question": "1. Which debt payoff method saves the most interest?",
+          "options": ["Snowball", "Avalanche", "Minimum Payments", "Consolidation"],
+          "correct_option": "Avalanche",
+          "misconception_map": {
+             "Snowball": {"cat": "Strategy Confusion", "text": "Snowball is for psychological wins; Avalanche saves money."},
+             "Minimum Payments": {"cat": "Debt Trap", "text": "This keeps you in debt the longest."},
+             "Consolidation": {"cat": "Tool vs Strategy", "text": "Consolidation is a tool; Avalanche is the mathematical strategy."}
+          }
+        },
+        {
+          "q_id": 2,
+          "question": "2. What makes up the biggest part of your credit score?",
+          "options": ["Credit Mix", "Payment History", "New Credit", "Total Debt"],
+          "correct_option": "Payment History",
+          "misconception_map": {
+             "Total Debt": {"cat": "Scoring Myth", "text": "Utilization matters, but on-time payments matter most (35%)."},
+             "New Credit": {"cat": "Scoring Myth", "text": "Opening accounts is a minor factor (10%)."},
+             "Credit Mix": {"cat": "Scoring Myth", "text": "Types of credit is a minor factor (10%)."}
+          }
+        },
+        {
+          "q_id": 3,
+          "question": "3. What is a 'Good' credit utilization ratio?",
+          "options": ["Under 30%", "Over 50%", "0%", "100%"],
+          "correct_option": "Under 30%",
+          "misconception_map": {
+             "Over 50%": {"cat": "Utilization Error", "text": "This signals high risk to lenders."},
+             "0%": {"cat": "Utilization Error", "text": "0% is good, but under 30% is the general rule for active use."},
+             "100%": {"cat": "Utilization Error", "text": "Maxing out cards destroys your score."}
+          }
+        },
+        {
+          "q_id": 4,
+          "question": "4. Is carrying a balance on a credit card good for your score?",
+          "options": ["Yes, it shows activity", "No, pay it in full", "Yes, banks like it", "Only if it's a large balance"],
+          "correct_option": "No, pay it in full",
+          "misconception_map": {
+             "Yes, it shows activity": {"cat": "Credit Myth", "text": "You do not need to pay interest to build credit."},
+             "Yes, banks like it": {"cat": "Profit vs Score", "text": "Banks profit from interest, but your score doesn't benefit."},
+             "Only if it's a large balance": {"cat": "Credit Myth", "text": "High balances actually hurt your score."}
+          }
+        },
+        {
+          "q_id": 5,
+          "question": "5. What is a Predatory Loan?",
+          "options": ["A Mortgage", "A Student Loan", "A Payday Loan", "A Business Loan"],
+          "correct_option": "A Payday Loan",
+          "misconception_map": {
+             "A Mortgage": {"cat": "Loan ID Error", "text": "Mortgages are standard secured loans."},
+             "A Student Loan": {"cat": "Loan ID Error", "text": "These are usually regulated federal/private loans."},
+             "A Business Loan": {"cat": "Loan ID Error", "text": "Standard commercial lending."}
+          }
+        },
+        {
+          "q_id": 6,
+          "question": "6. How long does a Chapter 7 bankruptcy stay on your report?",
+          "options": ["1 year", "5 years", "10 years", "Forever"],
+          "correct_option": "10 years",
+          "misconception_map": {
+             "1 year": {"cat": "Severity Underestimation", "text": "Bankruptcy is a long-term record."},
+             "5 years": {"cat": "Severity Underestimation", "text": "It lasts longer than 5 years."},
+             "Forever": {"cat": "Severity Overestimation", "text": "It does fall off eventually."}
+          }
+        },
+        {
+          "q_id": 7,
+          "question": "7. When refinancing a loan, what is the main goal?",
+          "options": ["Extend the term", "Lower the interest rate", "Change the bank logo", "Get more cash"],
+          "correct_option": "Lower the interest rate",
+          "misconception_map": {
+             "Extend the term": {"cat": "Strategy Error", "text": "This might lower payments but costs more total interest."},
+             "Change the bank logo": {"cat": "Irrelevant Factor", "text": "Branding doesn't matter."},
+             "Get more cash": {"cat": "Strategy Error", "text": "Cash-out refis exist, but the primary financial goal is usually rate reduction."}
+          }
+        }
+      ]
+    }
+  ]
+}
